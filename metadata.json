@@ -1,0 +1,6 @@
+{
+  "name": "Retail Solutions & Technologies",
+  "description": "Trusted AIDC solutions provider in India offering barcode printers, barcode scanners, thermal receipt printers, POS machines, mobile computers, RFID terminals, BarTender software, and official driver support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
