@@ -116,9 +116,9 @@ export function HomePage({ onNavigate, onSelectProduct, onOpenEnquiry }: HomePag
             </div>
           </div>
 
-          {/* Real 1920x525 Campaign Banner Frame */}
+          {/* Flagship 16:9 Studio Campaign Banner Frame */}
           <div className="relative rounded-xl overflow-hidden border border-slate-200 bg-[#F1F5F9]">
-            <div className="aspect-[16/7] sm:aspect-[1920/640] lg:aspect-[1920/540] w-full overflow-hidden">
+            <div className="aspect-[16/9] sm:aspect-[16/8.2] lg:aspect-[16/7.2] w-full overflow-hidden">
               <SafeImage
                 src={activeSlide.bannerUrl}
                 alt={activeSlide.title}

@@ -39,14 +39,15 @@ export const COMPANY = {
 
 export const HERO_SLIDES: HeroSlide[] = [
   {
-    id: 'rst-main',
-    eyebrow: 'Authorized Master Distributor & Service Partner',
-    title: 'Precision AIDC, Barcode & POS Hardware for Modern Operations',
+    id: 'retsol-campaign',
+    eyebrow: 'Retsol — Our Own Brand, Made for India',
+    title: 'Smart POS Terminals, Receipt Printers & Wireless Scanners',
     subtitle:
-      'Supplying barcode printers, thermal receipt printers, rugged scanners, POS terminals, and mobile computers across 20+ industries nationwide.',
-    bannerUrl: 'https://www.retailsolution.in/wp-content/uploads/2024/12/retail-banner.jpg',
-    ctaLabel: 'Explore Products',
-    secondaryLabel: 'Download Drivers',
+      'High-speed thermal billing printers, touchscreen POS machines, and rugged 1D/2D Bluetooth scanners backed by direct Chennai factory service.',
+    bannerUrl: '/src/assets/images/retsol_banner_v2_1798457841118.jpg',
+    brandSlug: 'retsol',
+    ctaLabel: 'View Retsol Range',
+    secondaryLabel: 'Retsol Drivers',
   },
   {
     id: 'tsc-campaign',
@@ -54,7 +55,7 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Desktop to Heavy-Duty Industrial Label Printing',
     subtitle:
       'High-speed thermal transfer and sustainable TH DH Series printers engineered for retail, warehousing, healthcare, and logistics floors.',
-    bannerUrl: 'https://www.retailsolution.in/wp-content/uploads/2024/12/tsc-banner.jpg',
+    bannerUrl: '/src/assets/images/tsc_bright_banner_1798457330829.jpg',
     brandSlug: 'tsc',
     ctaLabel: 'View TSC Range',
     secondaryLabel: 'TSC Drivers',
@@ -65,21 +66,10 @@ export const HERO_SLIDES: HeroSlide[] = [
     title: 'Japanese-Engineered Receipt & Industrial Label Printers',
     subtitle:
       'Compact CL-E Series desktop units, CL-S industrial workhorses, and fast CT-Series POS receipt printers built for continuous shifts.',
-    bannerUrl: 'https://www.retailsolution.in/wp-content/uploads/2024/12/citizen-banner.jpg',
+    bannerUrl: '/src/assets/images/citizen_bright_banner_1798457332654.jpg',
     brandSlug: 'citizen',
     ctaLabel: 'View Citizen Range',
     secondaryLabel: 'Citizen Drivers',
-  },
-  {
-    id: 'datalogic-campaign',
-    eyebrow: 'Datalogic Automatic Data Capture',
-    title: 'High-Throughput Handheld, Fixed & Industrial Scanners',
-    subtitle:
-      'From Gryphon cordless checkout imagers and Magellan bi-optic scanners to PowerScan rugged units and Matrix stationary readers.',
-    bannerUrl: 'https://www.retailsolution.in/wp-content/uploads/2024/12/datalogic-banner.jpg',
-    brandSlug: 'datalogic',
-    ctaLabel: 'View Datalogic Range',
-    secondaryLabel: 'Datalogic Drivers',
   },
 ];
 
